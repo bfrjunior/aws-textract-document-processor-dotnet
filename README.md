@@ -124,13 +124,3 @@ Verifica os logs no CloudWatch:
 - **AWSSDK.S3** - Cliente S3
 - **Amazon.Lambda.S3Events** - Contratos do evento S3
 
----
-
-## 📚 Aprendizados
-
-✅ Criar pipeline serverless event-driven  
-✅ Configurar trigger S3 → Lambda  
-✅ Usar Amazon Textract para OCR  
-✅ Processar blocos de texto retornados pelo Textract  
-✅ Logar resultados no CloudWatch  
-✅ Entender limitações da API síncrona vs assíncrona
